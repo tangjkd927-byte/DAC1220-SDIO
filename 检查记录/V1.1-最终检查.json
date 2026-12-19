@@ -1,0 +1,864 @@
+{
+  "版本": "DAC1220-SDIO-V1.1-FAB",
+  "工程_SHA256": "a0a55c3f259aa40f3b3b72f426badf981566e4bfe1e2049cd5d1239ae7d8b1c3",
+  "裸板包_SHA256": "eb5cac1417866c1ce91fff38e50ddd80649c73335f75d268b9c0ac2565862072",
+  "顶面钢网包_SHA256": "e6d9761a577c7072d24bc358e012ca1a37ac562afce3f707680a0743a179e437",
+  "嘉立创EDA专业版": "4.1.128",
+  "审查项目": "Board1 / PCB1 / 4 sheets",
+  "PCB_DRC": [],
+  "SCH_DRC": [],
+  "原理图_PCB网表_焊盘一致": 223,
+  "相对V1变更_原网络与新网络": {
+    "U2.4": [
+      "",
+      "BP33"
+    ],
+    "C40.1": [
+      null,
+      "BP33"
+    ],
+    "C40.2": [
+      null,
+      "GND"
+    ]
+  },
+  "物料": {
+    "gap": 1.7475200000000024,
+    "native_catalog_count": 38,
+    "intl_catalog_count": 2,
+    "quantity": 77,
+    "parts": 40,
+    "source_rows": 40,
+    "pads": 223,
+    "warnings": 0,
+    "supplier_match_groups": 0,
+    "other_sch_warnings": [],
+    "net_BP": "BP33",
+    "catalog_fallback": [],
+    "legacy_device_names": [
+      "C14",
+      "C23",
+      "L1",
+      "R8",
+      "X1"
+    ]
+  },
+  "交付分层_SHA256": {
+    "DAC1220-SDIO-V1.1-FAB-裸板Gerber.zip": {
+      "Gerber_TopLayer.GTL": "f1a34e953eeb424e5672f9e6fdfb9d4b9733a7affac1f59708061c6364c14ca4",
+      "Gerber_BottomLayer.GBL": "a0fd50414404be7e9a73bd12bea65b281cd3774f7b96d5c0644d3d8a4e4b40d5",
+      "Gerber_TopSilkscreenLayer.GTO": "8be085128a3cd243844cf0c9255d82290aa7b47b849b5c0b726afe67a1b4d39c",
+      "Gerber_BottomSilkscreenLayer.GBO": "3313379d932323fcdb80f565f333369ecc933a0bae4951cefc2bdeb853b68cf8",
+      "Gerber_TopSolderMaskLayer.GTS": "45d9693dbfa9e24cec7d6604950a8eecf6a82ad01f6079bbb1c46f7914fadda4",
+      "Gerber_BottomSolderMaskLayer.GBS": "9bdd3ceee3c407e0d7b256d0f1680f89358b0a23fcb6d4c43f142df8d59f78b4",
+      "Gerber_BoardOutlineLayer.GKO": "fc20bd31999b52f6a7bf45af36c3109e296122fe080e3552c6af90a30295d060",
+      "Drill_PTH_Through.DRL": "d8cb9f250f8da5cd3cfa648021bff75b471117404668b0780118896da40f8d59",
+      "Drill_NPTH_Through.DRL": "fc7b50d56c608e18249646d9f6dac15558fb2a91336a6bffbeeb7665d2cb1179"
+    },
+    "DAC1220-SDIO-V1.1-FAB-顶面钢网.zip": {
+      "Gerber_TopPasteMaskLayer.GTP": "6a90a7c36ce921d27a995067e2ac681dd7af35c9878866657d40ea6b202576e9",
+      "Gerber_BoardOutlineLayer.GKO": "fc20bd31999b52f6a7bf45af36c3109e296122fe080e3552c6af90a30295d060"
+    }
+  },
+  "派生过程": "裸板 9 文件与原生输出完全一致。独立顶面钢网调整 U16 两个专用矩形光圈，共 6 个开口。检查使用两包相同文件及原生辅助层重组，source_zip_sha256 和 Gerber_SHA256 对应重组的内部检查压缩包。底面仅 P1 两处需手焊。",
+  "铜箔连通与钻孔": {
+    "copper_ok": true,
+    "pads": 223,
+    "vias": 59,
+    "pth": 59,
+    "npth": 4,
+    "named_nets": 36,
+    "nc": 18,
+    "missing_plated": [],
+    "unexpected_drills": [],
+    "missing_npth": [],
+    "unexpected_npth": [],
+    "missing_features": [],
+    "outline_draws": 4,
+    "checks": [
+      {
+        "pixels_per_mm": 100,
+        "errors": [],
+        "mixed": [],
+        "split": {},
+        "contact_groups": 54,
+        "ok": true
+      },
+      {
+        "pixels_per_mm": 160,
+        "errors": [],
+        "mixed": [],
+        "split": {},
+        "contact_groups": 54,
+        "ok": true
+      }
+    ],
+    "outline_verified_by_vector_check": true
+  },
+  "本地几何检查": {
+    "units": "mm",
+    "source_zip_sha256": "038c4237a1ceb7358d162094924f9e13cc1b95ccb082c1317f2aad372f96fcc3",
+    "outline_paths": [
+      [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          40.0
+        ]
+      ],
+      [
+        [
+          0.0,
+          40.0
+        ],
+        [
+          55.0,
+          40.0
+        ]
+      ],
+      [
+        [
+          55.0,
+          40.0
+        ],
+        [
+          55.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          55.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "four_segments_55x40": true,
+    "VIA_count": 59,
+    "NPTH_count": 4,
+    "hole_gap": {
+      "gap": 0.62915,
+      "pair": [
+        "via:f092a7abc28b7642",
+        "via:037264a4f18518df"
+      ],
+      "below": []
+    },
+    "min_drill": 0.3048,
+    "drill_to_edge": [
+      1.3476,
+      "via:cb16d2351b2bb0e2"
+    ],
+    "T": {
+      "copper_edge": [
+        0.29991,
+        "Pad@52.3001,10.5981"
+      ],
+      "silk_edge": [
+        0.20204,
+        "PolygonModel@0.3290,20.0041"
+      ],
+      "copper_groups": {
+        "Copper": 21091,
+        "Pad": 225,
+        "Via": 59,
+        "Track": 511
+      },
+      "unknown_track": [],
+      "unnamed_copper": [
+        "Pad@4.0000,4.0000",
+        "Pad@3.9690,36.0000",
+        "Pad@50.9690,4.0000",
+        "Pad@50.8130,35.7810"
+      ],
+      "min_track_width": 0.1524,
+      "min_ring": 0.1524,
+      "silk_width": 0.1,
+      "pads_min_size": [
+        0.26,
+        "U16.1"
+      ],
+      "mask_count": 225,
+      "paste_count": 221,
+      "pads_min_distance": {
+        "gap": 0.19,
+        "pair": [
+          "U16.1",
+          "U16.6"
+        ],
+        "below": []
+      },
+      "different_net_pads": {
+        "gap": 0.19,
+        "pair": [
+          "U16.1",
+          "U16.6"
+        ],
+        "below": []
+      },
+      "mask_web": {
+        "gap": 0.14,
+        "pair": [
+          "U16.1",
+          "U16.6"
+        ],
+        "below": []
+      },
+      "paste_web": {
+        "gap": 0.24999,
+        "pair": [
+          "C8.2",
+          "C12.1"
+        ],
+        "below": []
+      },
+      "mask_to_via_hole": {
+        "gap": 0.10209,
+        "pair": [
+          "U5.11",
+          "via:3a51843e9a16a6d1"
+        ],
+        "below": []
+      },
+      "pad_to_via_hole": {
+        "gap": 0.15289,
+        "pair": [
+          "U5.11",
+          "via:3a51843e9a16a6d1"
+        ],
+        "below": []
+      },
+      "mask_to_silk": {
+        "gap": 0.10375,
+        "pair": [
+          "C16.2",
+          "PolygonModel@28.3536,16.0094"
+        ],
+        "below": [],
+        "below_count": 0
+      },
+      "pad_to_silk": {
+        "gap": 0.15434,
+        "pair": [
+          "U4.2",
+          "PolygonModel@36.8786,35.2423"
+        ],
+        "below": [],
+        "below_count": 0
+      },
+      "silk_overlap_pads": [],
+      "silk_near_pads": [],
+      "mask_to_track": {
+        "gap": 0.10605,
+        "pair": [
+          "C39.1",
+          "Track@21.4566,12.9857"
+        ],
+        "below": []
+      },
+      "diff_nets_no_pour": {
+        "gap": 0.1524,
+        "pair": [
+          "Track@21.7424,15.3905",
+          "Track@21.4376,15.5040"
+        ],
+        "below": []
+      },
+      "mask_to_via_outer": {
+        "gap": -0.05031,
+        "pair": [
+          "U5.11",
+          "via:3a51843e9a16a6d1"
+        ],
+        "below": [
+          [
+            -0.05031,
+            "U5.11",
+            "via:3a51843e9a16a6d1"
+          ],
+          [
+            -0.04882,
+            "U5.14",
+            "via:85a6423b643e496f"
+          ],
+          [
+            -0.04307,
+            "C31.2",
+            "via:d0a770a125ac34d6"
+          ],
+          [
+            -0.04267,
+            "C11.2",
+            "via:8dd7067b86eb9dc0"
+          ],
+          [
+            -0.0424,
+            "P1.1",
+            "via:f5af00a7e49dc667"
+          ],
+          [
+            -0.039,
+            "R17.1",
+            "via:ad811b00810bb1ec"
+          ],
+          [
+            -0.03146,
+            "C7.1",
+            "via:2b5591de2eb6deea"
+          ],
+          [
+            -0.0302,
+            "U4.1",
+            "via:b32088832b0cf8c8"
+          ],
+          [
+            -0.03008,
+            "C9.1",
+            "via:d590ad8dae096079"
+          ],
+          [
+            -0.03003,
+            "U10.1",
+            "via:16cd85a7e946816a"
+          ],
+          [
+            -0.02999,
+            "C19.1",
+            "via:687a013c238c592d"
+          ],
+          [
+            -0.0299,
+            "C5.1",
+            "via:3cf9d06a978cbc4d"
+          ],
+          [
+            -0.02983,
+            "U2.1",
+            "via:7eee57bb4e833832"
+          ],
+          [
+            -0.02494,
+            "C39.2",
+            "via:b848ee94cd963223"
+          ],
+          [
+            -0.01945,
+            "JP1.6",
+            "via:e2336481840c0ff5"
+          ],
+          [
+            -0.0137,
+            "C13.1",
+            "via:504eb1d273409a37"
+          ],
+          [
+            -0.0136,
+            "R5.1",
+            "via:c92d97bfebe15524"
+          ],
+          [
+            -0.00813,
+            "C12.1",
+            "via:6dfbd0fccbae021a"
+          ]
+        ]
+      },
+      "mask_to_other_via_outer": {
+        "gap": 0.11536,
+        "pair": [
+          "U2.4",
+          "via:53b3515a14737f18"
+        ],
+        "below": []
+      },
+      "npth_to_local_copper": {
+        "gap": 2.52352,
+        "pair": [
+          "NPTH@4.0000,4.0000",
+          "via:ee9c347550450740"
+        ],
+        "below": []
+      },
+      "npth_to_pour": {
+        "gap": 2.2,
+        "pair": [
+          "NPTH@4.0000,4.0000",
+          "Copper@3.0408,7.9016"
+        ],
+        "below": []
+      },
+      "diff_net_to_pour": {
+        "gap": 0.25538,
+        "pair": [
+          "Track@11.8902,16.7080",
+          "GND@12.2144,17.0331"
+        ],
+        "below": [],
+        "below_count": 0
+      },
+      "mask_to_pour": {
+        "gap": 0.20554,
+        "pair": [
+          "U4.3",
+          "GND@40.3110,35.0522"
+        ],
+        "below": [],
+        "below_count": 0
+      },
+      "outer_same_net_occurrences": 18,
+      "U16": {
+        "copper": {
+          "U16.1": [
+            0.26,
+            0.41
+          ],
+          "U16.2": [
+            0.26,
+            0.36
+          ],
+          "U16.3": [
+            0.26,
+            0.36
+          ],
+          "U16.6": [
+            0.26,
+            0.36
+          ],
+          "U16.5": [
+            0.26,
+            0.36
+          ],
+          "U16.4": [
+            0.26,
+            0.36
+          ]
+        },
+        "mask": {
+          "U16.1": [
+            0.31,
+            0.46
+          ],
+          "U16.2": [
+            0.31,
+            0.41
+          ],
+          "U16.3": [
+            0.31,
+            0.41
+          ],
+          "U16.6": [
+            0.31,
+            0.41
+          ],
+          "U16.5": [
+            0.31,
+            0.41
+          ],
+          "U16.4": [
+            0.31,
+            0.41
+          ]
+        },
+        "paste": {
+          "U16.1": [
+            0.2,
+            0.35
+          ],
+          "U16.2": [
+            0.2,
+            0.3
+          ],
+          "U16.3": [
+            0.2,
+            0.3
+          ],
+          "U16.6": [
+            0.2,
+            0.3
+          ],
+          "U16.5": [
+            0.2,
+            0.3
+          ],
+          "U16.4": [
+            0.2,
+            0.3
+          ]
+        }
+      },
+      "mask_errors": [],
+      "paste_errors": [],
+      "paste_overhang_review": [],
+      "pads_with_mask_and_paste": 221,
+      "missing_named_pads": [],
+      "missing_vias": [],
+      "unknown_vias": [],
+      "same_net_pad_joins": [],
+      "mask_to_unrelated_pad": {
+        "gap": 0.165,
+        "pair": [
+          "U16.1",
+          "U16.6"
+        ],
+        "below": []
+      },
+      "paste_to_unrelated_pad": {
+        "gap": 0.22,
+        "pair": [
+          "U16.1",
+          "U16.6"
+        ],
+        "below": []
+      },
+      "npth_foil": []
+    },
+    "B": {
+      "copper_edge": [
+        0.29991,
+        "Pad@52.3001,10.5978"
+      ],
+      "silk_edge": [
+        0.47772,
+        "Text@18.3629,0.5755"
+      ],
+      "copper_groups": {
+        "Copper": 4363,
+        "Pad": 6,
+        "Via": 59,
+        "Track": 65
+      },
+      "unknown_track": [],
+      "unnamed_copper": [
+        "Pad@4.0000,4.0000",
+        "Pad@3.9690,36.0000",
+        "Pad@50.9690,4.0000",
+        "Pad@50.8130,35.7810"
+      ],
+      "min_track_width": 0.2032,
+      "min_ring": 0.1524,
+      "silk_width": 0.1524,
+      "pads_min_size": [
+        1.2,
+        "P1.3"
+      ],
+      "mask_count": 6,
+      "paste_count": 2,
+      "pads_min_distance": {
+        "gap": 3.90007,
+        "pair": [
+          "P1.3",
+          "P1.4"
+        ],
+        "below": []
+      },
+      "different_net_pads": {
+        "gap": null,
+        "pair": null,
+        "below": []
+      },
+      "mask_web": {
+        "gap": 3.79847,
+        "pair": [
+          "P1.3",
+          "P1.4"
+        ],
+        "below": []
+      },
+      "paste_web": {
+        "gap": 3.90007,
+        "pair": [
+          "P1.3",
+          "P1.4"
+        ],
+        "below": []
+      },
+      "mask_to_via_hole": {
+        "gap": 0.11,
+        "pair": [
+          "P1.4",
+          "via:f5af00a7e49dc667"
+        ],
+        "below": []
+      },
+      "pad_to_via_hole": {
+        "gap": 0.16081,
+        "pair": [
+          "P1.4",
+          "via:f5af00a7e49dc667"
+        ],
+        "below": []
+      },
+      "mask_to_silk": {
+        "gap": 0.28903,
+        "pair": [
+          "P1.3",
+          "Text@51.9145,17.1635"
+        ],
+        "below": [],
+        "below_count": 0
+      },
+      "pad_to_silk": {
+        "gap": 0.33983,
+        "pair": [
+          "P1.3",
+          "Text@51.9145,17.1635"
+        ],
+        "below": [],
+        "below_count": 0
+      },
+      "silk_overlap_pads": [],
+      "silk_near_pads": [],
+      "mask_to_track": {
+        "gap": 0.10959,
+        "pair": [
+          "P1.3",
+          "Track@45.9937,12.8518"
+        ],
+        "below": []
+      },
+      "diff_nets_no_pour": {
+        "gap": 0.14927,
+        "pair": [
+          "Track@20.0119,17.4033",
+          "Track@20.0049,16.8759"
+        ],
+        "below": []
+      },
+      "mask_to_via_outer": {
+        "gap": -0.0424,
+        "pair": [
+          "P1.4",
+          "via:f5af00a7e49dc667"
+        ],
+        "below": [
+          [
+            -0.0424,
+            "P1.4",
+            "via:f5af00a7e49dc667"
+          ]
+        ]
+      },
+      "mask_to_other_via_outer": {
+        "gap": null,
+        "pair": null,
+        "below": []
+      },
+      "npth_to_local_copper": {
+        "gap": 2.52352,
+        "pair": [
+          "NPTH@4.0000,4.0000",
+          "via:ee9c347550450740"
+        ],
+        "below": []
+      },
+      "npth_to_pour": {
+        "gap": 2.2,
+        "pair": [
+          "NPTH@4.0000,4.0000",
+          "Copper@3.0408,7.9016"
+        ],
+        "below": []
+      },
+      "diff_net_to_pour": {
+        "gap": 0.25644,
+        "pair": [
+          "via:2b5591de2eb6deea",
+          "GND@9.6178,2.8118"
+        ],
+        "below": [],
+        "below_count": 0
+      },
+      "mask_to_pour": {
+        "gap": null,
+        "pair": null,
+        "below": [],
+        "below_count": 0
+      },
+      "outer_same_net_occurrences": 1,
+      "U16": {
+        "copper": {},
+        "mask": {},
+        "paste": {}
+      },
+      "mask_errors": [],
+      "paste_errors": [],
+      "paste_overhang_review": [],
+      "pads_with_mask_and_paste": 2,
+      "missing_named_pads": [],
+      "missing_vias": [],
+      "unknown_vias": [],
+      "same_net_pad_joins": [],
+      "mask_to_unrelated_pad": {
+        "gap": null,
+        "pair": null,
+        "below": []
+      },
+      "paste_to_unrelated_pad": {
+        "gap": null,
+        "pair": null,
+        "below": []
+      },
+      "npth_foil": []
+    },
+    "checks_to_resolve": [],
+    "profile": "FR4 | 2 layer | 1 oz | green LDI | tented vias | routed",
+    "capability_reference": "https://www.jlc.com/portal/vtechnology.html",
+    "method": "Gerber vector clearances; arcs tessellated, limited to this design. Verify actual cutouts and minimum copper widths with CAM. Paste window overhang is reported separately for assembly review. Negative signed gaps denote contacts, not overlap depths. No factory verification."
+  },
+  "装配模型": {
+    "单位": "mm",
+    "OBJ_SHA256": "e3d5655636606f8fe16737d9bf6e7cfdb8815d2dcdffde6fcfdee0848b6e0240",
+    "Gerber_SHA256": "038c4237a1ceb7358d162094924f9e13cc1b95ccb082c1317f2aad372f96fcc3",
+    "器件数": 77,
+    "器件三角面数": 91732,
+    "全板器件对数": 2926,
+    "整件包围盒相交对数": 0,
+    "整件最小保守间隙": [
+      "U2",
+      "C40",
+      0.1008
+    ],
+    "最近五对分材质保守间隙": [
+      [
+        "U2",
+        "C40",
+        0.3611
+      ],
+      [
+        "C1",
+        "C2",
+        0.41
+      ],
+      [
+        "C8",
+        "C12",
+        0.45
+      ],
+      [
+        "C16",
+        "C28",
+        0.48
+      ],
+      [
+        "C20",
+        "R8",
+        0.485
+      ]
+    ],
+    "重点器件最近邻间隙下限": {
+      "U16": [
+        "C39",
+        0.6021
+      ],
+      "C40": [
+        "U2",
+        0.3611
+      ],
+      "C8": [
+        "C12",
+        0.45
+      ],
+      "C2": [
+        "C1",
+        0.41
+      ],
+      "U8": [
+        "C5",
+        0.7988
+      ],
+      "JP1": [
+        "D6",
+        0.9512
+      ],
+      "P1": [
+        "R27",
+        1.0064
+      ],
+      "U9": [
+        "R19",
+        0.5459
+      ]
+    },
+    "安装孔_同心直径7圆柱": [
+      {
+        "中心与孔径": [
+          3.969,
+          36.0,
+          3.2
+        ],
+        "最近器件": "JP1",
+        "器件间隙下限": 1.2499,
+        "距最近阻焊开窗": 0.6816,
+        "板内边距": 0.469
+      },
+      {
+        "中心与孔径": [
+          4.0,
+          4.0,
+          3.2
+        ],
+        "最近器件": "JP1",
+        "器件间隙下限": 1.2501,
+        "距最近阻焊开窗": 1.0799,
+        "板内边距": 0.5
+      },
+      {
+        "中心与孔径": [
+          50.813,
+          35.781,
+          3.2
+        ],
+        "最近器件": "U8",
+        "器件间隙下限": 0.4641,
+        "距最近阻焊开窗": 0.7531,
+        "板内边距": 0.687
+      },
+      {
+        "中心与孔径": [
+          50.969,
+          4.0,
+          3.2
+        ],
+        "最近器件": "P1",
+        "器件间隙下限": 2.443,
+        "距最近阻焊开窗": 2.447,
+        "板内边距": 0.5
+      }
+    ],
+    "连接器": {
+      "模型板厚": 1.6001,
+      "SMA右边外伸": 10.2002,
+      "SMA圆筒后端与右板边距离": 0.7002,
+      "SMA板底下方外伸": 1.1999,
+      "JP1左端距板边": 0.328,
+      "板顶最高器件": "JP1",
+      "板顶最大高度": 6.1915
+    },
+    "范围": "OBJ 按原生材质块和位号中心对齐。器件包围盒与材质包围盒均为保守下限。螺帽按直径 7 mm 同心圆柱预检，未计偏心、公差、焊料、配线、工具及外壳。SMA 要求核实实际夹口及成品板厚。"
+  },
+  "外部板厂检查": "未上传",
+  "实测": "未进行",
+  "Gerber丝印检查": {
+    "3": {
+      "面": "顶面",
+      "文字数": 12,
+      "最小字形高度_mm": 1.05156,
+      "文字外接框最小间距_mm": 0.31572,
+      "文字到过孔孔边_mm": 0.2393
+    },
+    "4": {
+      "面": "底面",
+      "文字数": 94,
+      "最小字形高度_mm": 1.05156,
+      "文字外接框最小间距_mm": 0.23844,
+      "文字到过孔孔边_mm": 0.13821
+    }
+  }
+}
